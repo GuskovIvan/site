@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сведения об образовательной организации | Пример</title>
+<style>
+    /* Базовые стили */
+    body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: all 0.2s ease;
+}
+    .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+    /* Версия для слабовидящих (активируется кнопкой) */
+    body.vision-impaired {
+    font-size: 20px;
+    background: #000;
+    color: #ff0;
+}
+    body.vision-impaired a {
+    color: #0ff;
+}
+    body.vision-impaired .container {
+    background: #000;
+}
+    /* Шапка и навигация */
+    header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+    .vision-btn {
+    background: #f39c12;
+    border: none;
+    color: #fff;
+    padding: 8px 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+    nav {
+    background: #34495e;
+    padding: 10px 0;
+}
+    nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+    nav ul li {
+    margin: 5px 15px;
+}
+    nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+    nav ul li a:hover {
+    text-decoration: underline;
+}
+    /* Таблицы */
+    table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+    th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+    th {
+    background-color: #f2f2f2;
+}
+    /* Подвал */
+    footer {
+    text-align: center;
+    margin-top: 30px;
+    padding: 15px;
+    background: #2c3e50;
+    color: #fff;
+    font-size: 14px;
+}
+    @media (max-width: 768px) {
+    nav ul {
+    flex-direction: column;
+    align-items: center;
+}
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="container" style="background: none; box-shadow: none;">
+        <h1>Федеральное государственное бюджетное образовательное учреждение высшего образования «Примерный университет»</h1>
+        <button class="vision-btn" onclick="toggleVision()">Версия для слабовидящих</button>
+    </div>
+</header>
+<nav>
+    <div class="container" style="background: none;">
+        <ul>
+            <li><a href="common.html">Основные сведения</a></li>
+            <li><a href="struct.html">Структура и органы управления</a></li>
+            <li><a href="docs.html">Документы</a></li>
+            <li><a href="education.html">Образование</a></li>
+            <li><a href="employees.html">Руководство. Педагогический состав</a></li>
+            <li><a href="objects.html">Материально-техническое обеспечение</a></li>
+            <li><a href="paid.html">Платные образовательные услуги</a></li>
+            <li><a href="finance.html">Финансово-хозяйственная деятельность</a></li>
+            <li><a href="vacant.html">Вакантные места</a></li>
+            <li><a href="scholarships.html">Стипендии и меры поддержки</a></li>
+            <li><a href="international.html">Международное сотрудничество</a></li>
+            <li><a href="catering.html">Организация питания</a></li>
+            <li><a href="standarts.html">Образовательные стандарты</a></li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+    <!-- Основной контент: подраздел "Основные сведения" -->
+    <h2>Основные сведения</h2>
+
+    <!-- Информация в виде таблицы для удобства пользователя -->
+    <table>
+        <tr>
+            <th style="width: 30%;">Полное наименование</th>
+            <td itemprop="fullName">Федеральное государственное бюджетное образовательное учреждение высшего образования «Примерный университет»</td>
+        </tr>
+        <tr>
+            <th>Сокращенное наименование</th>
+            <td>ФГБОУ ВО «Примерный университет»</td>
+        </tr>
+        <tr>
+            <th>Дата создания</th>
+            <td itemprop="RegDate">15 сентября 1995 года</td>
+        </tr>
+        <tr>
+            <th>Учредитель</th>
+            <td>
+                <!-- Микроформат для учредителя согласно словарю UchredLaw -->
+                <div itemscope itemtype="http://obrnadzor.gov.ru/microformats/UchredLaw">
+                    <span itemprop="nameUchred">Министерство науки и высшего образования Российской Федерации</span><br>
+                    <strong>Руководитель:</strong> <span itemprop="fullnameUchred">Фальков Валерий Николаевич</span><br>
+                    <strong>Юридический адрес:</strong> <span itemprop="addressUchred">125009, г. Москва, ул. Тверская, д. 11</span><br>
+                    <strong>Телефон:</strong> <span itemprop="telUchred">+7 (495) 547-12-34</span><br>
+                    <strong>E-mail:</strong> <span itemprop="mailUchred">info@minobrnauki.gov.ru</span><br>
+                    <strong>Сайт:</strong> <span itemprop="websiteUchred">https://minobrnauki.gov.ru</span>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <th>Место нахождения образовательной организации</th>
+            <td itemprop="Address">123456, г. Примерный, ул. Университетская, д. 1</td>
+        </tr>
+        <tr>
+            <th>Места осуществления образовательной деятельности (филиалы)</th>
+            <td>
+                <ul>
+                    <li>456789, г. Филиальный, пр. Студентов, д. 10</li>
+                </ul>
+            </td>
+        </tr>
+        <tr>
+            <th>Режим, график работы</th>
+            <td itemprop="WorkTime">
+                Понедельник – пятница: 9:00 – 18:00<br>
+                Суббота: 9:00 – 14:00<br>
+                Воскресенье: выходной
+            </td>
+        </tr>
+        <tr>
+            <th>Контактные телефоны</th>
+            <td itemprop="Telephone">+7 (123) 456-78-90 (приемная ректора), +7 (123) 456-78-91 (учебный отдел)</td>
+        </tr>
+        <tr>
+            <th>Адреса электронной почты</th>
+            <td itemprop="E-mail">rector@exampleuniversity.ru, info@exampleuniversity.ru</td>
+        </tr>
+        <tr>
+            <th>Лицензия на осуществление образовательной деятельности</th>
+            <td>
+                <a href="#" target="_blank">Серия 90Л01 № 123456, регистрационный № 7890 от 20.05.2020</a><br>
+                (выписка из реестра лицензий представлена в виде электронного документа)
+            </td>
+        </tr>
+        <tr>
+            <th>Свидетельство о государственной аккредитации</th>
+            <td>
+                <a href="#" target="_blank">Серия 90А01 № 123456, регистрационный № 4567 от 10.06.2025</a><br>
+                (выписка из реестра организаций, имеющих аккредитацию)
+            </td>
+        </tr>
+    </table>
+
+    <!-- Дополнительная информация о филиалах (если есть) с микроразметкой -->
+    <h3>Филиалы</h3>
+    <div itemscope itemtype="http://obrnadzor.gov.ru/microformats/UchredLaw"> <!-- Филиал можно описать через отдельный элемент, но для примера используем ту же структуру -->
+        <ul>
+            <li>
+                <strong>Наименование филиала:</strong> <span itemprop="nameUchred">Филиал в г. Филиальный</span><br>
+                <strong>Адрес:</strong> <span itemprop="addressUchred">456789, г. Филиальный, пр. Студентов, д. 10</span>
+            </li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 ФГБОУ ВО «Примерный университет». Все права защищены.</p>
+    <p>Дата последнего обновления информации: 22.03.2026</p>
+</footer>
+
+<script>
+    // Простая функция для версии для слабовидящих (увеличение шрифта, инверсия)
+    function toggleVision() {
+    document.body.classList.toggle('vision-impaired');
+}
+</script>
+</body>
+</html>
